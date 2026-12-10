@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Page Lens</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Page Lens</h1>
+  <p id="status" role="status" hidden></p>
+
+  <section id="inspector" hidden>
+    <p id="page-title"></p>
+    <dl id="stats"></dl>
+    <button id="toggle-widget" type="button"></button>
+    <label><input type="checkbox" data-target="headings"> Подсветить заголовки</label>
+    <label><input type="checkbox" data-target="images"> Подсветить img без alt</label>
+  </section>
+
+  <section>
+    <h2>Заметки по доменам</h2>
+    <ul id="notes"></ul>
+    <p id="empty" hidden>Заметок пока нет</p>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
